@@ -8,11 +8,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 ## Unreleased
 
+
+
+## [4.3.1-granska.1] – 2026-12-22
+
 ### Changed
 
-- Update to base version [`4.3.1`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.3.1) from upstream, original repository.
-- Nginx: set real IP from trusted upstream proxy.
-- Lower SSR rate limit limit to 60 requests per minute.
+- Update to base version [`4.3.1`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.3.1) from upstream, original repository. ([1f78ce6](https://github.com/slsfi/topelius-lukukirjat-frontend/commit/1f78ce6ef8450bd6dfafdf66b973caedd3b4de73))
+- Nginx: set real IP from trusted upstream proxy. ([b5ff6ba](https://github.com/slsfi/topelius-lukukirjat-frontend/commit/b5ff6ba972da3cbd2b27d8935879440a109f84a8))
+- Lower SSR rate limit limit to 60 requests per minute. ([b17f8ee](https://github.com/slsfi/topelius-lukukirjat-frontend/commit/b17f8ee133712e6a8f8ea47e9d0c786a437a63d4))
 
 
 
@@ -2111,6 +2115,7 @@ siteLogoDimensions: {
 [1.0.1]: https://github.com/slsfi/digital-edition-frontend-ng/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/v1.0.0
 
+[4.3.1-granska.1]: https://github.com/slsfi/topelius-lukukirjat-frontend/compare/4.2.1-granska.1...4.3.1-granska.1
 [4.2.1-granska.1]: https://github.com/slsfi/topelius-lukukirjat-frontend/compare/4.1.1-testa.1...4.2.1-granska.1
 [4.1.1-granska.1]: https://github.com/slsfi/topelius-lukukirjat-frontend/compare/4.1.0-testa.1...4.1.1-granska.1
 [4.1.0-testa.1]: https://github.com/slsfi/topelius-lukukirjat-frontend/compare/4.0.0-testa.1...4.1.0-testa.1
